@@ -1,0 +1,166 @@
+<!DOCTYPE html> 
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maria Clara | Portfólio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <!-- Perfil -->
+        <img src="assets/Foto perfil.jpeg" alt="Foto de perfil" class="profile-img">
+        <h1 class="name">Maria Clara</h1>
+        <p class="role">Desenvolvedora Front-end do Programa Trilhas</p>
+
+        <!-- Menu Principal -->
+        <div id="home-section" class="section active">
+            <button class="menu-btn" onclick="showSection('about-section')">Sobre mim</button>
+            <button class="menu-btn" onclick="showSection('projects-section')">Veja meus projetos</button>
+            <a href="https://drive.google.com/drive/folders/1ZCFpiCq75jmShPk_KhpHqbdzmBl4y_CZ" class="menu-btn" target="_blank" rel="noopener" onclick="alert('Página de certificados!')">Acesse os meus certificados</a>
+        </div>
+
+        <!-- Sobre Mim -->
+        <div id="about-section" class="section">
+            <button class="back-btn" onclick="showSection('home-section')">← Voltar ao menu</button>
+            <p class="about-text">
+                Me formei recentemente em Licenciatura Pedagogia pela UEMA. Porém também me identifico com a Tecnologia e já realizei alguns cursos relacionados a mesma e Design gráfico e quero agregar as duas áreas. E sou estudante do programa Trilhas uma futura desenvolvedora Front-end, e estou em busca de aprimorar os conhecimentos e desenvolver minhas habilidades.
+            </p>
+        </div>
+
+         <!-- Projetos e Exercícios -->
+        <div id="projects-section" class="section">
+            <div class="top-bar">
+                <button type="button" class="back-btn" onclick="showSection('home-section')">← Voltar ao menu</button>
+            </div>
+
+            <!-- Botões internos na aba de projetos -->
+            <div class="filter-tabs" role="tablist" aria-label="Filtrar projetos e exercícios">
+                <button type="button" class="filter-btn active" data-filter="all" onclick="filterItems('all')">Todos</button>
+                <button type="button" class="filter-btn" data-filter="projects" onclick="filterItems('projects')">Projetos</button>
+                <button type="button" class="filter-btn" data-filter="exercises" onclick="filterItems('exercises')">Exercícios</button>
+            </div>
+
+            <div class="projects-grid">
+                <!-- PROJETO 1 -->
+                <article class="project-card" data-category="projects">
+                    <img src="assets/Projeto 1 Java-Script.png" alt="Sistema de gamers em JavaScript" class="project-img">
+                    <div class="card-content">
+                        <span class="badge badge-project">Projeto</span>
+                        <h3 class="card-title">Sistema Gamers JS</h3>
+                        <p class="card-desc">Lógica de programação e interatividade desenvolvidas em JavaScript.</p>
+                        <a href="https://github.com/MariClaraFront-end/Sistema-gamers.js" class="project-link" target="_blank" rel="noopener">Acessar projeto →</a>
+                    </div>
+                </article>
+
+                <!-- PROJETO 2 -->
+                <article class="project-card" data-category="projects">
+                    <img src="assets/Projeto 2 HTML.png" alt="Projeto em HTML" class="project-img">
+                    <div class="card-content">
+                        <span class="badge badge-project">Projeto</span>
+                        <h3 class="card-title">Estrutura Web HTML</h3>
+                        <p class="card-desc">Marcação semântica e estruturação de páginas web.</p>
+                        <a href="https://github.com/MariClaraFront-end/HTML" class="project-link" target="_blank" rel="noopener">Acessar projeto →</a>
+                    </div>
+                </article>
+
+                <!-- PROJETO 3 -->
+                <article class="project-card" data-category="projects">
+                    <img src="assets/img lista de compras.jpg" alt="Aplicação de lista de compras" class="project-img">
+                    <div class="card-content">
+                        <span class="badge badge-project">Projeto</span>
+                        <h3 class="card-title">Lista de Compras</h3>
+                        <p class="card-desc">Aplicação interativa para organizar itens e tarefas do dia a dia.</p>
+                        <a href="https://github.com/MariClaraFront-end/lista-de-compras" class="project-link" target="_blank" rel="noopener">Acessar projeto →</a>
+                    </div>
+                </article>
+
+                <!-- PROJETO 4 -->
+                <article class="project-card" data-category="projects">
+                    <img src="assets/Jogos clássicos.png" alt="Jogos clássicos" class="project-img">
+                    <div class="card-content">
+                        <span class="badge badge-project">Projeto</span>
+                        <h3 class="card-title">Jogos Clássicos</h3>
+                        <p class="card-desc">Recriação de jogos clássicos aplicando lógica, eventos e DOM.</p>
+                        <a href="https://github.com/MariClaraFront-end/Jogos-classicos" class="project-link" target="_blank" rel="noopener">Acessar projeto →</a>
+                    </div>
+                </article>
+
+                <!-- NOVO PROJETO (DESAFIO 2 - Formulário de Cadastro) -->
+                <article class="project-card" data-category="projects">
+                    <img src="assets/Formulário.png" alt="Preview do Formulário de Cadastro do Desafio 2" class="project-img">
+                    <div class="card-content">
+                        <span class="badge badge-project">Projeto</span>
+                        <h3 class="card-title">Projeto Desafio 2 / Extra</h3>
+                        <p class="card-desc">Formulário de cadastro com validação em JavaScript.</p>
+                        <a href="https://github.com/MariClaraFront-end/FormularioTrilhas" class="project-link" target="_blank" rel="noopener">Acessar projeto →</a>
+                    </div>
+                </article>
+
+              
+                <!-- EXERCÍCIO 1 -->
+                <article class="project-card" data-category="exercises">
+                    <img src="assets/Exercicio calculadora.png" alt="Exercício de interatividade e responsividade" class="project-img">
+                    <div class="card-content">
+                        <span class="badge badge-exercise">Exercício</span>
+                        <h3 class="card-title">Exercício 01 — Interatividade e Responsividade </h3>
+                        <p class="card-desc">Prática de interatividade e responsividade em páginas web.</p>
+                        <a href="https://github.com/MariClaraFront-end/Interatividade-e-Responsividade" class="project-link" target="_blank" rel="noopener">Ver exercício →</a>
+                    </div>
+                </article>
+
+                <!-- EXERCÍCIO 2 -->
+                <article class="project-card" data-category="exercises">
+                    <img src="assets/Cadastro e-mail.png" alt="Exercício de interatividade com JavaScript" class="project-img">
+                    <div class="card-content">
+                        <span class="badge badge-exercise">Interatividade com JavaScript</span>
+                        <h3 class="card-title">Exercício 02 — Interatividade com JavaScript</h3>
+                        <p class="card-desc">Prática de interatividade com JavaScript.</p>
+                        <a href="https://github.com/MariClaraFront-end/Interatividade-com-JavaScript" class="project-link" target="_blank" rel="noopener">Ver exercício →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+
+        <!-- Redes Sociais -->
+        <div class="social-icons">
+            <a href="https://github.com/MariClaraFront-end" target="_blank" rel="noopener" title="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+    </div>
+
+    <script>
+        function showSection(sectionId) {
+            const sections = document.querySelectorAll('.section');
+            sections.forEach(sec => sec.classList.remove('active'));
+
+            const target = document.getElementById(sectionId);
+            if (target) {
+                target.classList.add('active');
+            }
+        }
+
+        function openProjectsTab(filterType) {
+            showSection('projects-section');
+            filterItems(filterType);
+        }
+
+        function filterItems(filterType) {
+            const cards = document.querySelectorAll('#projects-section .project-card');
+            const buttons = document.querySelectorAll('#projects-section .filter-btn');
+
+            buttons.forEach(btn => {
+                btn.classList.toggle('active', btn.dataset.filter === filterType);
+            });
+
+            cards.forEach(card => {
+                const category = card.dataset.category;
+                const shouldShow = filterType === 'all' || category === filterType;
+                card.style.display = shouldShow ? '' : 'none';
+            });
+        }
+    </script>
+</body>
+</html>
